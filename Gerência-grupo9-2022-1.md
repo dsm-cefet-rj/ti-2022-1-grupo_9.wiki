@@ -165,3 +165,22 @@ Para calcularmos o Período de retorno, iremos ver a partir de qual período pod
 | 22  | 4.224   | R$ 3.376,09   | 1080   | -R$ 863,20   |R$ 42.264,31  |
 | 23  |4.224    | R$ 3.341,88   | 1140   |  -R$ 901,93  |R$ 44.704,26  |
 | Soma  |   |  R$ 75.803,08  |   | -R$ 31.098,82   | |
+
+Como podemos ver a partir do mês 7 o projeto começa a angariar lucros. Tendo um período de retorno de 7 meses.
+
+## Índice Benefício-Custo 
+
+O índice Benefício-Custo se trata sobre o somatório dos valores presentes da receita divido pelo somatório dos valores presentes das despesas sendo assim: 
+
+R$ 75.803,08/ -R$ 31.098,82 = 2,437 
+
+Portanto nosso IBC = 2,4 
+
+## Benefícios 
+
+Diminuição do CAC (custo de aquisição de clientes) por oferecer uma maneira direta de reservas, uma maneira de lidar com a baixa taxa de retenção de clientes através do remarketing já que, a taxa de retenção de clientes na hotelaria tem em média 55% e o remarketing é uma ótima forma de manter o cliente interessado através de anúncios que procuram por usuários que já estão procurando pelo produto. Uma forma de angariar novos clientes fiéis aumentando assim o lifetime value da empresa, possível aumento de clientes o que pode indiretamente angariar negociações com empresas de turismo na região possibilitando uma nova fonte de receita.
+
+## Riscos
+
+Primeiramente as estimativas são infladas pelo fato de não ter índices de turismo na região nem informações mais conclusivas sobre o negócio. Marketing digital no mercado de hotelaria é algo extremamente concorrido, um exemplo disso é a concorrência para aparecer em primeiro em termos de busca simples como “pousada no Rio de Janeiro”, para contornar este obstáculo, empresas normalmente preferem termos de cauda larga que são mais baratos e tem características mais complexas do negócio como por exemplo “Pousada no Rio de Janeiro perto da praia”, para a criação desse termo porém é necessário um conhecimento grande sobre o negócio e o mercado. Outro risco é o fato de o design ter que ser tão atraente ou mais atraente do que sites de reserva third-party, isto pois quanto mais longo é o processo de compra de um cliente maior é a chance de desistência ou churn rate, e sites de reserva são especialistas em facilitar o máximo possível a compra de uma reserva. 
+ 
