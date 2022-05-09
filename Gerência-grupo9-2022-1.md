@@ -56,7 +56,9 @@ Sendo a nossa campanha de marketing simulada ter como alvo atingir 80 mil pessoa
 
 Primeiro faremos o Churn rate, que se trata sobre a taxa de cancelamento de clientes, para ajudar a estimar essa métrica utilizaremos a taxa de retenção do cliente que de acordo com o site Surveysparrow (site de dados para ajuda de gerenciamento de empresas), a hotelaria tem uma das menores taxas de retenção de clientes, tendo uma média de 55%. Assim reduziremos esse número para 1320 conversões. 
 
-Além disto, uma viagem pode ser planejada ao longo do ano e concentradas em temporadas (como não há índices de turismo da região não é possível saber quando a alta e a baixa temporada acontecem). Sendo assim distribuiremos as conversões ao longo de um ano tendo cerca de 110 reservas por mês. 
+Além disto, uma viagem pode ser planejada ao longo do ano e concentradas em temporadas (como não há índices de turismo da região não é possível saber quando a alta e a baixa temporada acontecem). Sendo assim distribuiremos as conversões ao longo de um ano tendo cerca de 110 reservas por mês.
+
+**Observação: Isto significa um CAC (custo de aquisição de clientes) de R$9,09** 
 
 No pior caso possível nenhuma dessas reservas foi um aumento do número esperado e assim não podemos contar com o valor total da reserva, porém se todos forem feitos através do site invés de um site de reservas third-party representaria um ganho de 12% em cada reserva. Sendo o valor médio de quartos nessa pousada um valor de 320 reais, a receita mensal final estimada seria de 4.224 reais. 
 
