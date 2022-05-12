@@ -10,7 +10,7 @@ Há começar pelas despesas,
 
 O limite previsto na lei para estágios em cursos presenciais é de 40 horas semanais, o que gera uma variação de 20 a 40 horas semanais em estágios, para o cálculo de despesa e o valor homem-hora levaremos em conta uma média de 30 horas semanais 
 
-De acordo com o site Vagas a média salárial de um estagiario de computação no Brasil é de 1206 reais, o que levaria com a média de 30 horas semanais num valor homem hora de 10.05 reais. O grupo contém 3 alunos o que por semana custaria 904,50 reais por semana  
+A média salárial de um estagiario de computação no Brasil é de 1600 reais, o que levaria com a média de 30 horas semanais num valor homem hora de 10.05 reais. O grupo contém 3 alunos o que por semana custaria 904,50 reais por semana  
 
 Considerando um sprint de 2 semanas e que, numa projeção superficial, leve 5 sprints para completar os 5 casos de uso apresentados pelo grupo, levariam 2 meses e meio para o término do serviço para a pousada. E em homem-hora isto custaria 9040,50 reais (sem levar em conta custos de manutenção do site depois do término deste). 
 
