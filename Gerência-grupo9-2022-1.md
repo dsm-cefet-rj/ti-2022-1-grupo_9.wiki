@@ -168,6 +168,7 @@ Para calcularmos o Período de retorno, iremos ver a partir de qual período pod
 | 22  | 2.112|R$ 1.688,04 | 196| -R$ 156,66   |R$ 16.806,28 |
 | 23  |2.112| R$ 1.670,94| 196|  -R$ 155,07 |R$ 18.322,15|
 | Soma  |   |  R$ 37.901,54  |   | -R$ 19.579,39   ||
+
 Como podemos ver a partir do mês 12 o projeto começa a angariar lucros. Tendo um período de retorno de 12 meses.
 
 ## Índice Benefício-Custo 
