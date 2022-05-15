@@ -10,9 +10,9 @@ Há começar pelas despesas,
 
 O limite previsto na lei para estágios em cursos presenciais é de 40 horas semanais, o que gera uma variação de 20 a 40 horas semanais em estágios, para o cálculo de despesa e o valor homem-hora levaremos em conta uma média de 30 horas semanais 
 
-A média salárial de um estagiario de computação no Brasil é de 1600 reais, o que levaria com a média de 30 horas semanais num valor homem hora de 10.05 reais. O grupo contém 3 alunos o que por semana custaria 904,50 reais por semana  
+A média salárial de um estagiario de computação no Brasil é de 1600 reais, o que levaria com a média de 30 horas semanais num valor homem hora de 13.33 reais. O grupo contém 3 alunos o que por semana custaria 1200 reais por semana  
 
-Considerando um sprint de 2 semanas e que, numa projeção superficial, leve 5 sprints para completar os 5 casos de uso apresentados pelo grupo, levariam 2 meses e meio para o término do serviço para a pousada. E em homem-hora isto custaria 9040,50 reais (sem levar em conta custos de manutenção do site depois do término deste). 
+Considerando um sprint de 2 semanas e que, numa projeção superficial, leve 5 sprints para completar os 5 casos de uso apresentados pelo grupo, levariam 2 meses e meio para o término do serviço para a pousada. E em homem-hora isto custaria 12000 reais (sem levar em conta custos de manutenção do site depois do término deste). 
 
 Além disto temos o custo em domínio e hospedagem, um Domínio “.com.br” no site Registro.br custa 76 reais ao todo caso seja adquirido por 2 anos, e a hospedagem mais simples no serviço Hostgator custa em torno de 11,39 reais por mês ou 139,57 reais no plano anual, o que seria 279,14 num plano de dois anos. 
 
@@ -20,13 +20,13 @@ Além disso um site precisa de um certificado SSL para fornecer segurança para 
 
 Quanto ao custo de manutenção, podemos ter três tipos de manutenção sendo feitas, uma rotineira semanalmente uma trimestral para checar velocidades de carregamento e compatibilidades e uma anual para checar estratégias e design, os custos poderiam, portanto, serem separados da seguinte forma (projetando num caso em que possa ser feita por apenas um profissional que custe 10 reais a hora, e supondo o tempo de manutenção). 
 
-* Semanal – 2 horas comerciais – 20 reais por semana – 80 reais por mês 
+* Semanal – 2 horas comerciais – 26 reais por semana – 104 reais por mês 
 
-* Trimensal – 6 horas comerciais – 60 reais a cada 3 meses – 20 reais por mês 
+* Trimensal – 6 horas comerciais – 78 reais a cada 3 meses – 26 reais por mês 
 
-* Anual – Sprint de duas semanas – 600 reais por ano – 50 reais por mês 
+* Anual – Sprint de duas semanas – 800 reais por ano – 66 reais por mês 
 
-Portanto o custo mensal em manutenção seria em torno de 150 reais por mês 
+Portanto o custo mensal em manutenção seria em torno de 196 reais por mês 
 
 **Observação: Claro que estes custos não serão pagos mensalmente e sim conforme as manutenções sejam realizadas, isto será devidamente tratado na projeção do fluxo de caixa.** 
 
@@ -34,7 +34,7 @@ Por fim há o custo de marketing digital através de ferramentas como o google a
 
 Sendo assim, faremos uma estimativa bastante básica e superficial de um valor a ser investido, de acordo com o guia ekyte de gestão de marketing digital, um custo médio para atingir um público de 80 mil pessoas com cada pessoa vendo o anúncio três vezes precisa de um valor de 1000 reais investido. 
 
-Ao todo seria um investimento inicial de 10440,53 reais (ao longo dos dois meses e meio de construção do projeto) + 1800 reais anuais em manutenção e + 1000 reais sendo reinvestidos todo mês em marketing digital através de plataformas como o google ads e facebook ads. 
+Ao todo seria um investimento inicial de 12400,03 reais (ao longo dos dois meses e meio de construção do projeto) + 2352 reais anuais em manutenção e + 4000 reais em marketing digital através de plataformas como o google ads e facebook ads. 
 
 ### Receitas
 
@@ -46,21 +46,23 @@ Além disso devemos pensar que pelo fato de o negócio existir independente do s
 
 Precisamos poder estimar o aumento do número de clientes e projetar um ganho de em média 12% em cima de cada reserva. 
 
-Começando pelo aumento do número de clientes, utilizaremos um fator específico, a taxa de conversão. 
+Começando pelo aumento do número de clientes, utilizaremos um fator específico, O Click Through Rate (Ctr). 
 
-**Observação: Uma ótima métrica seriam índices de turismo na região da pousada, porém devido ao tamanho do munícipio tais métricas não foram encontradas com segurança o suficiente para ser feita uma estimativa.** 
+**Observação: Uma ótima métrica seriam índices de turismo na região da pousada, porém devido ao tamanho do munícipio tais métricas não foram encontradas com segurança o suficiente para ser feita uma estimativa.**
+
+O CTR é a probabilidade de um usuário clicar num anúncio, de acordo com o site _HospitalityNet_, o CTR médio na Hotelaria é de 12,56%, o que faz com que dos 320000 usuários visualizando a propaganda (através dos 4000 investidos em marketing digital), 40.192 clicariam. 
 
 A taxa de conversão se trata sobre o usuário clicar no anúncio e ser convertido a uma compra ou algo que a empresa considere valioso de seus possíveis clientes fazerem. A taxa de conversão média na hotelaria é de 3% de acordo com o site de marketing de hoteis Info-tickets.com. 
 
-Sendo a nossa campanha de marketing simulada ter como alvo atingir 80 mil pessoas poderíamos converter esse número em 2400 conversões. Este é um número bastante otimista e podemos reduzir ele de algumas formas para se atender melhor a realidade. 
+Tendo os 40.192 Usuários que clicaram no anúncio poderíamos converter esse número em 1206 conversões. Este é um número bastante otimista e podemos reduzir ele de algumas formas para se atender melhor a realidade. 
 
-Primeiro faremos o Churn rate, que se trata sobre a taxa de cancelamento de clientes, para ajudar a estimar essa métrica utilizaremos a taxa de retenção do cliente que de acordo com o site Surveysparrow (site de dados para ajuda de gerenciamento de empresas), a hotelaria tem uma das menores taxas de retenção de clientes, tendo uma média de 55%. Assim reduziremos esse número para 1320 conversões. 
+Primeiro faremos o Churn rate, que se trata sobre a taxa de cancelamento de clientes, para ajudar a estimar essa métrica utilizaremos a taxa de retenção do cliente que de acordo com o site Surveysparrow (site de dados para ajuda de gerenciamento de empresas), a hotelaria tem uma das menores taxas de retenção de clientes, tendo uma média de 55%. Assim reduziremos esse número para 663 conversões. 
 
-Além disto, uma viagem pode ser planejada ao longo do ano e concentradas em temporadas (como não há índices de turismo da região não é possível saber quando a alta e a baixa temporada acontecem). Sendo assim distribuiremos as conversões ao longo de um ano tendo cerca de 110 reservas por mês.
+Além disto, uma viagem pode ser planejada ao longo do ano e concentradas em temporadas (como não há índices de turismo da região não é possível saber quando a alta e a baixa temporada acontecem). Sendo assim distribuiremos as conversões ao longo de um ano tendo cerca de 55 reservas por mês.
 
-**Observação: Isto significa um CAC (custo de aquisição de clientes) de R$9,09** 
+**Observação: Isto significa um CAC (custo de aquisição de clientes) de R$72,72** 
 
-No pior caso possível nenhuma dessas reservas foi um aumento do número esperado e assim não podemos contar com o valor total da reserva, porém se todos forem feitos através do site invés de um site de reservas third-party representaria um ganho de 12% em cada reserva. Sendo o valor médio de quartos nessa pousada um valor de 320 reais, a receita mensal final estimada seria de 4.224 reais. 
+No pior caso possível nenhuma dessas reservas foi um aumento do número esperado e assim não podemos contar com o valor total da reserva, porém se todos forem feitos através do site invés de um site de reservas third-party representaria um ganho de 12% em cada reserva. Sendo o valor médio de quartos nessa pousada um valor de 320 reais, a receita mensal final estimada seria de 2112 reais. 
 
 Certos motivos levam a considerar esta quantia uma boa estimativa, pois mais que seja um grande número de reservas sendo contabilizados estas reservas estão sendo consideradas como apenas uma diária e também não estão sendo contabilizados outras fontes de receita como por exemplo a alimentação dos clientes. 
 
@@ -70,30 +72,30 @@ Por fim podemos projetar o fluxo de caixa ele será contabilizado em linhas repr
 
  | Meses  | Receita   |  Despesa  |
 | ------------ | ------------ | ------------ |
-|  0 | 0  | 4.016,23   |
-|   1|  0 |  3.616,20  |
-|   2| 0  |  2.808,10  |
-| 3  |  2.112  | 1040   |
-|  4 | 4.224   |  1080  |
-|   5| 4.224   | 1140   |
-|  6 | 4.224   | 1080   |
-|  7 | 4.224   | 1080   |
-|  8 | 4.224   | 1140   |
-|  9 |4.224    | 1080   |
-|  10 |4.224    | 1080   |
-|  11 | 4.224   |  1140  |
-|  12 |  4.224  | 1080   |
-|  13 | 4.224   | 1080   |
-|  14 | 4.224   | 1740   |
-|  15 | 4.224   | 1080   |
-|  16 | 4.224   | 1080   |
-|  17 |  4.224  |  1140  |
-|  18 |  4.224  | 1080   |
-|  19 |  4.224  | 1080   |
-|  20 |  4.224  | 1140   |
-|  21 |  4.224  | 1080   |
-|  22 |  4.224  | 1080   |
-|  23 |  4.224  | 1140   |
+|  0 | 0  | 400,03   |
+|   1|  0 |  4800  |
+|   2| 0  |  4800  |
+| 3  |  1.056  | 6498   |
+|  4 | 2.112  |  196  |
+|   5| 2.112   | 196   |
+|  6 | 2.112    | 196   |
+|  7 | 2.112   | 196   |
+|  8 | 2.112    | 196  |
+|  9 |2.112     | 196   |
+|  10 |2.112     | 196   |
+|  11 | 2.112    |  196  |
+|  12 |  2.112   | 196   |
+|  13 | 2.112     | 196   |
+|  14 | 2.112     | 196   |
+|  15 | 2.112     | 196   |
+|  16 | 2.112     | 196   |
+|  17 |  2.112    |  196  |
+|  18 |  2.112    | 196   |
+|  19 |  2.112    | 196   |
+|  20 |  2.112   | 196   |
+|  21 |  2.112    | 196   |
+|  22 |  2.112    | 196   |
+|  23 |  2.112    | 196   |
 
 **Observação: o motivo da receita no mês 3 estar cortado pela metade é devido ao fato de o projeto ficar pronto depois de 2 meses e meio.**
 
@@ -108,75 +110,73 @@ Devido a utilização de meses como períodos e taxa de juros anual, o os perío
 
 |  Meses  | Receita   |Valor presente da receita (taxa de 13%)    | Despesa   |Valor presente da despesa (taxa de 13%)    | 
 | ------------ | ------------ | ------------ | ------------ | ------------ | 
-|0   | 0   | 0   | 4.016,23   |-R$ 4.016,23    | 
-| 1  |  0  | 0   | 3.616,20   | -R$ 3.579,56   | 
-|2   | 0   | 0   | 2.808,10   |  -R$ 2.751,48  | 
-|3  | 2.112    | R$ 2.048,44   |1040    | -R$ 1.008,70   | 
-|4  |4.224   | R$ 4.055,38   |  1080  | -R$ 1.036,89   | 
-|5  |4.224    |R$ 4.014,28    | 1140  | -R$ 1.083,40   | 
-|6  | 4.224   | R$ 3.973,60   | 1080   |  -R$ 1.015,98  | 
-|7  |4.224    | R$ 3.933,34   |  1080  | -R$ 1.005,68   | 
-|8  |4.224    | R$ 3.893,48   | 1140   |  -R$ 1.050,80  | 
-|9  |4.224    | R$ 3.854,03   | 1080   |  -R$ 985,41  | 
-| 10  |4.224    | R$ 3.814,98   | 1080   | -R$ 975,42   | 
-| 11  | 4.224   | R$ 3.776,32   | 1140   |-R$ 1.019,18    | 
-| 12  | 4.224   | R$ 3.738,05   | 1080   | -R$ 955,75   | 
-| 13  | 4.224   | R$ 3.700,17   | 1080   |  -R$ 946,07  | 
-| 14  |4.224    |R$ 3.662,68    | 1740  | -R$ 1.508,77   | 
-| 15  |4.224    | R$ 3.625,57   | 1080   | -R$ 926,99   | 
-| 16  |4.224   | R$ 3.588,83   |  1080  | -R$ 917,60   | 
-| 17  | 4.224   |R$ 3.552,46    | 1140   | -R$ 958,76   | 
-| 18  | 4.224   | R$ 3.516,46   | 1080   | -R$ 899,10   | 
-|  19 | 4.224   | R$ 3.480,83   | 1080   |  -R$ 889,99  | 
-| 20  | 4.224   | R$ 3.445,56   | 1140   | -R$ 929,91   | 
-| 21  | 4.224   | R$ 3.410,65   | 1080   | -R$ 872,04   | 
-| 22  | 4.224   | R$ 3.376,09   | 1080   | -R$ 863,20   | 
-| 23  |4.224    | R$ 3.341,88   | 1140   |  -R$ 901,93  |
-| Soma  |   |  R$ 75.803,08  |   | -R$ 31.098,82   |
+|0   | 0   | 0   | 400,03|-R$ 400,03    | 
+| 1  |  0  | 0   | 4800| -R$ 4.751,36   | 
+|2   | 0   | 0   | 4800|  -R$ 4.703,21  | 
+|3  | 1.056    | R$ 1.024,22   |6498| -R$ 6.302,46   | 
+|4  |2.112   |  R$ 2.027,69  |  196| -R$ 188,18   | 
+|5  |2.112    |R$ 2.007,14| 196| -R$ 186,27   | 
+|6  | 2.112  |R$ 1.986,80 | 196|  -R$ 184,38  | 
+|7  |2.112    |R$ 1.966,67 |  196|  -R$ 182,51  | 
+|8  |2.112    |R$ 1.946,74 | 196|   -R$ 180,66 | 
+|9  |2.112    |R$ 1.927,01 | 196|  -R$ 178,83 | 
+| 10  |2.112    | R$ 1.907,49| 196| -R$ 177,02  | 
+| 11  | 2.112   |R$ 1.888,16 | 196| -R$ 175,23   | 
+| 12  | 2.112   | R$ 1.869,03| 196| -R$ 173,45   | 
+| 13  | 2.112   | R$ 1.850,09| 196|   -R$ 171,69 | 
+| 14  |2.112    |R$ 1.831,34| 196| -R$ 169,95   | 
+| 15  |2.112    | R$ 1.812,78| 196| -R$ 168,23  | 
+| 16  |2.112|R$ 1.794,41 |  196|  -R$ 166,53  | 
+| 17  | 2.112|R$ 1.776,23| 196|  -R$ 164,84 | 
+| 18  | 2.112|R$ 1.758,23 | 196| -R$ 163,17   | 
+|  19 | 2.112|R$ 1.740,42 | 196|  -R$ 161,52  | 
+| 20  | 2.112|R$ 1.722,78 | 196|  -R$ 159,88  | 
+| 21  | 2.112|R$ 1.705,32| 196|  -R$ 158,26 | 
+| 22  | 2.112|R$ 1.688,04 | 196| -R$ 156,66   | 
+| 23  |2.112| R$ 1.670,94| 196|  -R$ 155,07 |
+| Soma  |   |  R$ 37.901,54  |   | -R$ 19.579,39   |
 
-Por fim podemos encontrar o Valor Presente Líquido, de R$ 44.704,26. Este é um número bastante inflado por, novamente, utilizarmos métricas do mercado hoteleiro em geral invés de métricas do negócio em si. 
-
+Por fim podemos encontrar o Valor Presente Líquido, de R$ 18.322,15.
 ## Período de Retorno
 
 Para calcularmos o Período de retorno, iremos ver a partir de qual período podemos começar a angariar lucros, este cálculo levará em conta o valor presente das receitas menos o valor presente das despesas somados com o valor do período anterior (Ou seja o valor presente líquido em cada período de tempo): 
 
-|  Meses  | Receita   |Valor presente da receita (taxa de 13%)    | Despesa   |Valor presente da despesa (taxa de 13%)    | Retorno  |
+|  Meses  | Receita   |Valor presente da receita (taxa de 13%)    | Despesa   |Valor presente da despesa (taxa de 13%)    |    Retorno  |
 | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
-|0   | 0   | 0   | 4.016,23   |-R$ 4.016,23    |-R$ 4.016,23  |
-| 1  |  0  | 0   | 3.616,20   | -R$ 3.579,56   | -R$ 7.595,79 |
-|2   | 0   | 0   | 2.808,10   |  -R$ 2.751,48  | -R$ 10.347,27 |
-|3  | 2.112    | R$ 2.048,44   |1040    | -R$ 1.008,70   | -R$ 9.307,52 |
-|4  |4.224   | R$ 4.055,38   |  1080  | -R$ 1.036,89   |-R$ 6.289,03  |
-|5  |4.224    |R$ 4.014,28    | 1140  | -R$ 1.083,40   |-R$ 3.358,15  |
-|6  | 4.224   | R$ 3.973,60   | 1080   |  -R$ 1.015,98  |-R$ 400,53  |
-|7  |4.224    | R$ 3.933,34   |  1080  | -R$ 1.005,68   |R$ 2.527,13  |
-|8  |4.224    | R$ 3.893,48   | 1140   |  -R$ 1.050,80  |R$ 5.369,82  |
-|9  |4.224    | R$ 3.854,03   | 1080   |  -R$ 985,41  |R$ 8.238,44  |
-| 10  |4.224    | R$ 3.814,98   | 1080   | -R$ 975,42   | R$ 11.078,00 |
-| 11  | 4.224   | R$ 3.776,32   | 1140   |-R$ 1.019,18    |R$ 13.835,14  |
-| 12  | 4.224   | R$ 3.738,05   | 1080   | -R$ 955,75   |R$ 16.617,44  |
-| 13  | 4.224   | R$ 3.700,17   | 1080   |  -R$ 946,07  |R$ 19.371,55  |
-| 14  |4.224    |R$ 3.662,68    | 1740  | -R$ 1.508,77   |R$ 21.525,45  |
-| 15  |4.224    | R$ 3.625,57   | 1080   | -R$ 926,99   |R$ 24.224,03  |
-| 16  |4.224   | R$ 3.588,83   |  1080  | -R$ 917,60   |R$ 26.895,26  |
-| 17  | 4.224   |R$ 3.552,46    | 1140   | -R$ 958,76   | R$ 29.488,96 |
-| 18  | 4.224   | R$ 3.516,46   | 1080   | -R$ 899,10   |R$ 32.106,33  |
-|  19 | 4.224   | R$ 3.480,83   | 1080   |  -R$ 889,99  |R$ 34.697,17  |
-| 20  | 4.224   | R$ 3.445,56   | 1140   | -R$ 929,91   |R$ 37.212,82  |
-| 21  | 4.224   | R$ 3.410,65   | 1080   | -R$ 872,04   | R$ 39.751,43 |
-| 22  | 4.224   | R$ 3.376,09   | 1080   | -R$ 863,20   |R$ 42.264,31  |
-| 23  |4.224    | R$ 3.341,88   | 1140   |  -R$ 901,93  |R$ 44.704,26  |
-| Soma  |   |  R$ 75.803,08  |   | -R$ 31.098,82   | |
-
-Como podemos ver a partir do mês 7 o projeto começa a angariar lucros. Tendo um período de retorno de 7 meses.
+|0   | 0   | 0   | 400,03|-R$ 400,03    | -R$ 400,03|
+| 1  |  0  | 0   | 4800| -R$ 4.751,36   | -R$ 5.151,39|
+|2   | 0   | 0   | 4800|  -R$ 4.703,21  | -R$ 9.854,61|
+|3  | 1.056    | R$ 1.024,22   |6498| -R$ 6.302,46   |-R$ 15.132,84 |
+|4  |2.112   |  R$ 2.027,69  |  196| -R$ 188,18   |-R$ 13.293,33 |
+|5  |2.112    |R$ 2.007,14| 196| -R$ 186,27   | -R$ 11.472,46|
+|6  | 2.112  |R$ 1.986,80 | 196|  -R$ 184,38  |-R$ 9.670,04 |
+|7  |2.112    |R$ 1.966,67 |  196|  -R$ 182,51  |-R$ 7.885,88 |
+|8  |2.112    |R$ 1.946,74 | 196|   -R$ 180,66 | -R$ 6.119,80|
+|9  |2.112    |R$ 1.927,01 | 196|  -R$ 178,83 |-R$ 4.371,62 |
+| 10  |2.112    | R$ 1.907,49| 196| -R$ 177,02  |-R$ 2.641,15 |
+| 11  | 2.112   |R$ 1.888,16 | 196| -R$ 175,23   | -R$ 928,22|
+| 12  | 2.112   | R$ 1.869,03| 196| -R$ 173,45   | R$ 767,35|
+| 13  | 2.112   | R$ 1.850,09| 196|   -R$ 171,69 | R$ 2.445,75|
+| 14  |2.112    |R$ 1.831,34| 196| -R$ 169,95   | R$ 4.107,13|
+| 15  |2.112    | R$ 1.812,78| 196| -R$ 168,23  | R$ 5.751,69|
+| 16  |2.112|R$ 1.794,41 |  196|  -R$ 166,53  | R$ 7.379,57|
+| 17  | 2.112|R$ 1.776,23| 196|  -R$ 164,84 | R$ 8.990,96|
+| 18  | 2.112|R$ 1.758,23 | 196| -R$ 163,17   | R$ 10.586,03|
+|  19 | 2.112|R$ 1.740,42 | 196|  -R$ 161,52  | R$ 12.164,93|
+| 20  | 2.112|R$ 1.722,78 | 196|  -R$ 159,88  |R$ 13.727,83 |
+| 21  | 2.112|R$ 1.705,32| 196|  -R$ 158,26 | R$ 15.274,89|
+| 22  | 2.112|R$ 1.688,04 | 196| -R$ 156,66   |R$ 16.806,28 |
+| 23  |2.112| R$ 1.670,94| 196|  -R$ 155,07 |R$ 18.322,15|
+| Soma  |   |  R$ 37.901,54  |   | -R$ 19.579,39   ||
+Como podemos ver a partir do mês 12 o projeto começa a angariar lucros. Tendo um período de retorno de 12 meses.
 
 ## Índice Benefício-Custo 
 
 O índice Benefício-Custo se trata sobre o somatório dos valores presentes da receita divido pelo somatório dos valores presentes das despesas sendo assim: 
 
-R$ 75.803,08/ -R$ 31.098,82 = 2,437 
+R$ 37.901,54/ R$ 19.579,39  = 1,935 
 
-Portanto nosso IBC = 2,4 
+Portanto nosso IBC = 1,935 
 
 ## Benefícios 
 
