@@ -184,5 +184,19 @@ Diminuição do CAC (custo de aquisição de clientes) por oferecer uma maneira 
 
 ## Riscos
 
-Primeiramente as estimativas são infladas pelo fato de não ter índices de turismo na região nem informações mais conclusivas sobre o negócio. Marketing digital no mercado de hotelaria é algo extremamente concorrido, um exemplo disso é a concorrência para aparecer em primeiro em termos de busca simples como “pousada no Rio de Janeiro”, para contornar este obstáculo, empresas normalmente preferem termos de cauda larga que são mais baratos e tem características mais complexas do negócio como por exemplo “Pousada no Rio de Janeiro perto da praia”, para a criação desse termo porém é necessário um conhecimento grande sobre o negócio e o mercado. Outro risco é o fato de o design ter que ser tão atraente ou mais atraente do que sites de reserva third-party, isto pois quanto mais longo é o processo de compra de um cliente maior é a chance de desistência ou churn rate, e sites de reserva são especialistas em facilitar o máximo possível a compra de uma reserva. 
+Primeiramente as estimativas são infladas pelo fato de não ter índices de turismo na região nem informações mais conclusivas sobre o negócio. Marketing digital no mercado de hotelaria é algo extremamente concorrido, um exemplo disso é a concorrência para aparecer em primeiro em termos de busca simples como “pousada no Rio de Janeiro”, para contornar este obstáculo, empresas normalmente preferem termos de cauda larga que são mais baratos e tem características mais complexas do negócio como por exemplo “Pousada no Rio de Janeiro perto da praia”, para a criação desse termo porém é necessário um conhecimento grande sobre o negócio e o mercado. Outro risco é o fato de o design ter que ser tão atraente ou mais atraente do que sites de reserva third-party, isto pois quanto mais longo é o processo de compra de um cliente maior é a chance de desistência ou churn rate, e sites de reserva são especialistas em facilitar o máximo possível a compra de uma reserva.
+
+## Estrutura Analítica do Projeto
+
+ Uma Eap não foca somente na parte de produção e desenvolvimento, mas também em todas as partes que compõe um Projeto, assim estão incluidas várias partes que fazem parte do planejamento e validação do projeto.
  
+![EAP](https://user-images.githubusercontent.com/72893497/168495496-6c4b1497-20ff-45dd-8a71-75f08df8abb4.PNG)
+
+
+## Cronograma
+Para definição do Cronograma foram utilizadas perguntas aos desenvolvedores do grupo que quais tarefas são mais importantes, quais as mais dificeis e as mais fáceis e quanto tempo cada integrante tem para se dedicar ao projeto, com isso foram definidos os seguintes números, colocados como equivalentes a uma semana padrão de 30 horas de trabalho
+
+![Cronograma](https://user-images.githubusercontent.com/72893497/168496325-6f62d8ec-4bdb-42e5-b56d-04544a0780cd.PNG)
+
+
+
