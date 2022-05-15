@@ -188,15 +188,20 @@ Primeiramente as estimativas são infladas pelo fato de não ter índices de tur
 
 ## Estrutura Analítica do Projeto
 
- Uma Eap não foca somente na parte de produção e desenvolvimento, mas também em todas as partes que compõe um Projeto, assim estão incluidas várias partes que fazem parte do planejamento e validação do projeto.
+ Uma EAP não foca somente na parte de produção e desenvolvimento, mas também em todas as partes que compõe um Projeto, assim estão incluídas várias partes que fazem parte do planejamento e validação do projeto.
  
 ![EAP](https://user-images.githubusercontent.com/72893497/168495496-6c4b1497-20ff-45dd-8a71-75f08df8abb4.PNG)
 
 
 ## Cronograma
-Para definição do Cronograma foram utilizadas perguntas aos desenvolvedores do grupo que quais tarefas são mais importantes, quais as mais dificeis e as mais fáceis e quanto tempo cada integrante tem para se dedicar ao projeto, com isso foram definidos os seguintes números, colocados como equivalentes a uma semana padrão de 30 horas de trabalho
+Para definição do Cronograma foram utilizadas perguntas aos desenvolvedores do grupo que quais tarefas são mais importantes, quais as mais difíceis e as mais fáceis e quanto tempo cada integrante tem para se dedicar ao projeto, com isso foram definidos os seguintes números, colocados como equivalentes a uma semana padrão de 30 horas de trabalho.
+
 
 ![Cronograma](https://user-images.githubusercontent.com/72893497/168496325-6f62d8ec-4bdb-42e5-b56d-04544a0780cd.PNG)
+
+Além disso, na parte de componentização, foram definidas dependências a partir das prioridades que o grupo deu para cada parte e quais tarefas dependiam de uma para terminar.
+
+O que foi definido foi que a entidade Reservas depende da entidade Quartos para começar e que Pagamento depende de Reservas. E que as partes de Criar e Ler são mais importantes que Atualizar que é mais importante que Deletar.
 
 
 
