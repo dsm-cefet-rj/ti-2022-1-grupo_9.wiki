@@ -197,12 +197,90 @@ Primeiramente as estimativas são infladas pelo fato de não ter índices de tur
 ## Cronograma
 Para definição do Cronograma foram utilizadas perguntas aos desenvolvedores do grupo que quais tarefas são mais importantes, quais as mais difíceis e as mais fáceis e quanto tempo cada integrante tem para se dedicar ao projeto, com isso foram definidos os seguintes números, colocados como equivalentes a uma semana padrão de 30 horas de trabalho.
 
-
-![Cronograma](https://user-images.githubusercontent.com/72893497/168496325-6f62d8ec-4bdb-42e5-b56d-04544a0780cd.PNG)
-
 Além disso, na parte de componentização, foram definidas dependências a partir das prioridades que o grupo deu para cada parte e quais tarefas dependiam de uma para terminar.
 
 O que foi definido foi que a entidade Reservas depende da entidade Quartos para começar e que Pagamento depende de Reservas. E que as partes de Criar e Ler são mais importantes que Atualizar que é mais importante que Deletar.
+
+### Cronograma de Definição
+
+![image](https://user-images.githubusercontent.com/72893497/169679245-988e272e-d9a2-4450-8ac9-fe136da74e7c.png)
+
+### Cronograma de Construção - Front End
+
+![image](https://user-images.githubusercontent.com/72893497/169679268-f6294a1a-2a99-485e-90f3-3a1b23da964b.png)
+
+### Cronograma de Construção - Back End
+
+![image](https://user-images.githubusercontent.com/72893497/169679291-96e53267-d389-4739-8de8-4926a86c8047.png)
+
+### Cronograma de Validação
+
+![image](https://user-images.githubusercontent.com/72893497/169679309-c8eebb79-9afa-4756-a00c-5e8b05b461b1.png)
+
+## Orçamento do Projeto
+
+Foi utilizado a ferramenta de associação de recursos do software Project Libre para o orçamento dos trabalhos do projeto, com estes números, podemos aplicar as reservas de Contigência e de Gerência.
+
+### EAP com valores do Projeto - Definição
+
+![image](https://user-images.githubusercontent.com/72893497/169679445-55da2f61-d9c7-464c-aa8c-8432ed282d90.png)
+
+![image](https://user-images.githubusercontent.com/72893497/169679457-4d94b088-18ea-4a41-a3d4-9438a4e89cf8.png)
+
+### EAP com valores do Projeto - Construção Back-End
+
+![image](https://user-images.githubusercontent.com/72893497/169679504-6087f1eb-f08f-4ecf-b508-c30eb9ea8a4d.png)
+
+![image](https://user-images.githubusercontent.com/72893497/169679518-26b81317-bdc9-49a9-ae2b-2d85c72b113f.png)
+
+### EAP com valores do Projeto - Construção Front-End
+
+![image](https://user-images.githubusercontent.com/72893497/169679645-3f09af51-7b2f-4e5c-b6cd-0c782db20f19.png)
+
+![image](https://user-images.githubusercontent.com/72893497/169679653-e03d20d1-f8a7-46a3-97d4-2f46ac1324c1.png)
+
+### EAP com valores do Projeto - Validação
+
+![image](https://user-images.githubusercontent.com/72893497/169679667-8d73111e-ac1d-4e08-b585-afdc3f3c2bdf.png)
+
+### Reserva de Contingência e de Gerência
+
+A Reserva de Contingência se trata sobre uma avaliação e soma dos custos de riscos conhecidos para o projeto, enquanto a reserva de Gerência serve para ajudar na possibilidade de riscos desconhecidos.
+
+Os riscos para esse projeto em especifico se trata sobre:
+
+* Erro nas estimativas de tempo, aumentando o valor homem/hora
+* Reavaliação sobre atraência e dificuldade do uso da aplicação em comparação a sites third-party
+* Reavaliação na projeção do investimento em marketing digital
+
+Nestes riscos listados dois influenciam num aumento do valor homem/hora e do tempo para entrega do software e outro influencia no custo em investimento no marketing digital.
+
+Portanto para reservas de Contingência iremos:
+
+* Adicionar 4 semanas de valor homem hora para o caso de atraso
+* Adicionar 2 semanas de valor homem hora para o caso de reavaliação de atraência e dificuldade
+* Adicionar um investimento adicional de 1000 reais em marketing digital
+
+Isto soma-se a 7200 reais para a reserva de Contigência
+
+No caso da reserva de Gerência, a média do mercado é de 2% a 6% do orçamento do projeto, devido a inexperiência dos desenvolvedores e gerentes do projeto iremos utilizar a margem de 6%
+
+Resultando numa reserva de gerência de 877,43
+
+Portanto o orçamento total do projeto inclui 14623,82 de orçamento inicial estimado + 7200 de reserva de Contigência + 877,43 de reserva de Gerência
+Levando ao total de R$ 22.701,25
+
+Comparando com o primeiro orçamento estimado de R$16.400,03, este novo valor representa um aumento de 38.4% da primeira estimativa.
+
+## Plano de Qualidade
+
+
+
+
+
+
+
+
 
 
 
