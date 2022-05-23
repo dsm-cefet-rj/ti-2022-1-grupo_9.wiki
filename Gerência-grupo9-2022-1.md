@@ -272,6 +272,8 @@ Levando ao total de R$ 22.701,25
 
 Comparando com o primeiro orçamento estimado de R$16.400,03, este novo valor representa um aumento de 38.4% da primeira estimativa.
 
+link para o projeto no Project libre https://drive.google.com/file/d/1N3z-cEXgzwH9idyEliA4JzOWfTATO2Cm/view?usp=sharing
+
 ## Plano de Qualidade
 
 Como foi dito anteriormente, é importante garantir uma facilidade e rapidez na compra de uma reserva, para impedir que o usuário desista da compra. Como isto representa um dos principais riscos do projeto, é essencial a garantia da qualidade deste processo.
