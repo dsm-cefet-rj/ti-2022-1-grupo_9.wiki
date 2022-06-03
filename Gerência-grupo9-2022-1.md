@@ -284,7 +284,16 @@ Para isto serão feitos testes de qualidade junto com uma avaliação dos requis
 * Diagrama de causa-efeito - para identificar os possíveis  problemas que podem estar afetando o mal funcionamento do software e a diminuição da qualidade deste.
 * Gráfico de Pareto - para identificação de quais os maiores problemas que devem ser resolvidos para a resolução de um defeito ou para o aumento da qualidade do produto.
 
+## Plano de Comunicação
 
+|  Tipo de Comunicação | Público-alvo  | Método  | Frequência  |  Formato | Remetente  |
+| :------------: | :------------: | :------------: | :------------: | :------------: | :------------: |
+|  Discussão sobre gerenciamento do grupo | Desenvolvedores e gerente de projeto  | através de aplicativo de mensagem  |  Semanalmente | Discussão informal  |  Lucca | 
+| Reunião para entendimento do sprint semanal | Desenvolvedores  | Verbalmente ou através de aplicativo de chamadas  | Semanalmente  | Discussão informal  | Desenvolvedores  | |
+
+As comunicações acima serão utilizadas primeiramente para situar e preparar ao gerente sobre o que está sendo feito naquela semana e em seguida como comunicação interna da equipe sobre atualizações e definições sobre o projeto.
+
+## Plano de Riscos
 
 
 
