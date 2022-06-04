@@ -295,6 +295,14 @@ As comunicações acima serão utilizadas primeiramente para situar e preparar a
 
 ## Plano de Riscos
 
+### Definição de probabilidade impacto
+
+Começaremos a definir no escopo do projeto o que é considerado baixo/alto impacto e alta/baixa probabilidade
+
+
+![image](https://user-images.githubusercontent.com/72893497/171971946-517a3354-bd5d-4d3f-b8e0-3b7b0e815350.png)
+
+### Listagem de Riscos
 
 
 
