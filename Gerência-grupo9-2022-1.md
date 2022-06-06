@@ -278,11 +278,7 @@ link para o projeto no Project libre https://drive.google.com/file/d/1N3z-cEXgzw
 
 Como foi dito anteriormente, é importante garantir uma facilidade e rapidez na compra de uma reserva, para impedir que o usuário desista da compra. Como isto representa um dos principais riscos do projeto, é essencial a garantia da qualidade deste processo.
 
-Para isto serão feitos testes de qualidade junto com uma avaliação dos requisitos (ver se todos os requisitos estão presentes e funcionando do jeito que deveriam funcionar) utilizando análise de processos e diferentes ferramentas de visualizações dos possíveis problemas na qualidade. São eles:
-
-* Fluxograma - para ver melhor todo o processo do negócio e garantir que o software está seguindo corretamente.
-* Diagrama de causa-efeito - para identificar os possíveis  problemas que podem estar afetando o mal funcionamento do software e a diminuição da qualidade deste.
-* Gráfico de Pareto - para identificação de quais os maiores problemas que devem ser resolvidos para a resolução de um defeito ou para o aumento da qualidade do produto.
+Para isto serão feitos testes de qualidade junto com uma avaliação dos requisitos (ver se todos os requisitos estão presentes e funcionando do jeito que deveriam funcionar) utilizando análise de processos. Além disto será feito um controle de qualidade através de revisões de qualidade e avaliações automáticas do software para análise quantitativa dos processos sendo realizados
 
 ## Plano de Comunicação
 
