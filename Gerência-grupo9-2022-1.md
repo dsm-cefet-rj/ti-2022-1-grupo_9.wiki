@@ -317,7 +317,17 @@ Representando um plano "B" caso o risco realmente ocorra.
 * Risco 1 -> Redefinição do escopo do projeto e possíveis funcionalidades que tem menos prioridade no projeto e que podem ser eliminadas
 * Risco 2 -> Reavaliação do design do projeto e novos testes da qualidade
 
-### Status Report
+## Status Report
+
+![image](https://user-images.githubusercontent.com/72893497/173297947-aa5424a8-179e-4c39-99bd-0d742c93b2e4.png)
+
+### Índice de Desempenho do cronograma
+Para o cálculo do desempenho do cronograma foi calculado o número de entregáveis esperado dividido pelo número de entregáveis obtidos, neste caso
+o número é 7 entregáveis obtidos divididos pelos 8 esperados: 0,875
+
+### Índice de Desempenho do custo
+Para o cálculo do desempenho do custo foi feito a soma do orçamento em homem hora avaliado a partir do que já foi entregue mais o que foi utilizado para
+fazer a atividade que não foi entregue e está em atraso, este número soma 5.973,04 de Valor Agregado, já o custo real foi calculado a a partir do que foi obtido anteriormente, mais o tempo estimado em homem hora que será gasto terminando a tarefa em atraso e mais metade do valor da próxima atividade que está em risco de ocorrer atraso, este número é estimado em 7.140,66, portanto o Índice de Desempenho do custo é de 0,83
 
 
 
