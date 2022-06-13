@@ -284,8 +284,10 @@ Para isto serão feitos testes de qualidade junto com uma avaliação dos requis
 
 |  Tipo de Comunicação | Público-alvo  | Método  | Frequência  |  Formato | Remetente  |
 | :------------: | :------------: | :------------: | :------------: | :------------: | :------------: |
-|  Discussão sobre gerenciamento do grupo | Desenvolvedores e gerente de projeto  | através de aplicativo de mensagem  |  Semanalmente | Discussão informal  |  Lucca | 
-| Reunião para entendimento do sprint semanal | Desenvolvedores  | Verbalmente ou através de aplicativo de chamadas  | Semanalmente  | Discussão informal  | Desenvolvedores  | |
+|  Discussão sobre gerenciamento do grupo | Desenvolvedores e gerente de projeto  | através de aplicativo de mensagem  |  Semanalmente | Discussão informal  |  Gerente (Lucca) | 
+| Reunião para entendimento do sprint semanal | Desenvolvedores  | Verbalmente ou através de aplicativo de chamadas  | Semanalmente  | Discussão informal  | Desenvolvedores  | 
+ |Apresentação Semanal do andamento Gerencia | Gerente do Grupo (Lucca) | Verbalmente e pessoalmente|Semanalmente |Apresentação dos artefatos requisitados | Product Owner (Diogo)| 
+  |Apresentação Semanal do andamento PSW | Desenvolvedores |Verbalmente e Pessoalmente | Semanalmente |Apresentação dos artefatos requisitados |Product Owner (Diogo) | 
 
 As comunicações acima serão utilizadas primeiramente para situar e preparar ao gerente sobre o que está sendo feito naquela semana e em seguida como comunicação interna da equipe sobre atualizações e definições sobre o projeto.
 
@@ -300,22 +302,24 @@ Começaremos a definir no escopo do projeto o que é considerado baixo/alto impa
 
 ### Análise Qualitativa
 ![image](https://user-images.githubusercontent.com/72893497/172026329-1cdf5688-7918-4748-9438-c51d3149f384.png)
-![image](https://user-images.githubusercontent.com/72893497/172026345-f276dfb4-7ed6-4339-987d-ba35343c3dbb.png)
+
 
 
 ### Análise Quantitativa
 É utilizado como base para definição da alocação de recursos para prevenir ou mitigar os riscos acima da seguinte forma:
 * Risco 1 -> Atraso -> Probabilidade: ~52,5% -> Em caso de risco, mais 4 semanas de Homem/hora = 4800 -> Representando 2.520 reais para a Reserva de Contingência
 * Risco 2 -> Baixa qualidade -> Probabilidade: ~37,5% -> Em caso de risco mais 2 semanas de Homem/hora = 2400 e para Preveni-lo, treinamento que custará aproximadamente 909,82 reais em custo de homem/hora e preço do curso -> Representando 1.809,82 reais para a Reserva de Contingência
-* Risco 3 -> Baixo investimento em Marketing -> Probabilidade: ~22,5% -> Em caso de risco investimento de mais 1000 reais -> Representando 225 reais para a Reserva de Contingência
 
-Reavaliando assim a Reserva de Contingência para 4.554,82 reais
+Reavaliando assim a Reserva de Contingência para 4.329,82 reais
 
 ### Plano de Contingência
 Representando um plano "B" caso o risco realmente ocorra.
 * Risco 1 -> Redefinição do escopo do projeto e possíveis funcionalidades que tem menos prioridade no projeto e que podem ser eliminadas
 * Risco 2 -> Reavaliação do design do projeto e novos testes da qualidade
-* Risco 3 -> Reavaliação da estratégia de marketing e ou possíveis novos meios de comunicação que possam ser abordados
+
+### Status Report
+
+
 
 
 
