@@ -319,18 +319,36 @@ Representando um plano "B" caso o risco realmente ocorra.
 
 ## Status Report
 
+### Status Report 13/06
 ![image](https://user-images.githubusercontent.com/72893497/173297947-aa5424a8-179e-4c39-99bd-0d742c93b2e4.png)
 
+### Status Report 19/06
+![image](https://user-images.githubusercontent.com/72893497/174503125-aeec03c4-bd13-410d-8de3-b565ee534ce9.png)
+
+### Cálculo do valor agregado
+Para o cálculo do valor agregado e dos índices de desempenho foi primeiro posto numa planilha o custo planejado de cada tarefa, em seguida foi feito uma avaliação do quanto foi entregue cada tarefa.
+Para o calculo do custo real do projeto, foi feito em conjunto com os desenvolvedores uma escala de 1 a 10 para o quanto de esforço foi desempenhada cada tarefa, sendo a nota 5 algo como "eu desempenhei o que eu estimei que iria desempenhar".
+
+Abaixo uma imagem da escala e como cada uma das notas altera o valor planejado no custo real do projeto:
+### Escala
+![image](https://user-images.githubusercontent.com/72893497/174502572-564762e9-4814-4c4f-a6d0-8f44bbf0dd05.png)
+
+e abaixo a planilha com todos os valores:
+### Planilha
+![image](https://user-images.githubusercontent.com/72893497/174503184-d7f791cb-8ab5-44ee-8fcc-b7e28302d783.png)
+
+
+Para melhor visualização foi construído um gráfico:
+### Gráfico
+![Medio-de-valor-agregado](https://user-images.githubusercontent.com/72893497/174503197-4a2dfa2d-3ca6-4d21-8b2a-66d8cb60ee8e.jpg)
+
+
 ### Índice de Desempenho do cronograma
-Para o cálculo do desempenho do cronograma foi calculado o número de entregáveis esperado dividido pelo número de entregáveis obtidos, neste caso
-o número é 7 entregáveis obtidos divididos pelos 8 esperados: 0,875
+Para o cálculo do desempenho do cronograma foi feito a divisão do valor agregado pelo valor planejado no dia de hoje, isso se dá por 4746.98 divido por 5514.7. Que resulta num índice de desempenho do cronograma de 0,86
 
 ### Índice de Desempenho do custo
-Para o cálculo do desempenho do custo foi feito a soma do orçamento em homem hora avaliado a partir do que já foi entregue mais o que foi utilizado para
-fazer a atividade que não foi entregue e está em atraso, este número soma 5.973,04 de Valor Agregado, já o custo real foi calculado a a partir do que foi obtido anteriormente, mais o tempo estimado em homem hora que será gasto terminando a tarefa em atraso e mais metade do valor da próxima atividade que está em risco de ocorrer atraso, este número é estimado em 7.140,66, portanto o Índice de Desempenho do custo é de 0,83
-
-
-
+Para o cálculo do desempenho do custo foi feito a divisão do valor agregado pelo custo real no dia de hoje, isso se dá por 4746.98 divido por
+5275.16. Que resulta num índice de desempenho do custo de 0,899
 
 
 
