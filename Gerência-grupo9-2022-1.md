@@ -351,6 +351,33 @@ Para o cálculo do desempenho do custo foi feito a divisão do valor agregado pe
 5275.16. Que resulta num índice de desempenho do custo de 0,899
 
 
+## Relatório de Comunicação
+Temos quatro diferentes momentos de comunicação, afim de registrar cada faremos aqui um relatório da data da comunicação, meio de comunicação, envolvidos e informação envolvida:
+
+### Discussão sobre gerenciamento do grupo
+* Data: 26/06/22
+* Meio: Discord
+* Envolvidos: Lucca (Gerente) e os três desenvolvedores.
+* Informação envolvida: Teste da qualidade do projeto feito por Lucca, coleta do quanto foi trabalhado na semana, e o que foi discutido na ultima reunião de desenvolvedores.
+
+### Reunião de desenvolvedores
+* Data: 20/06/22
+* Meio: Discord
+* Envolvidos: Desenvolvedores
+* Informação envolvida: Discussão do que será apresentado e revisão dos diferentes artefatos que compõe a entrega semanal, neste caso, apresentação do front end funcional que estava atrasado e apresentação de todo o back end que foi adiantado.
+
+### Apresentação Semanal do andamento Gerencia
+* Data: 20/06/22
+* Meio: Presencial
+* Envolvidos: Lucca (Gerente), Diogo (Product Owner)
+* Informação envolvida: Apresentação do Status report semanal, Cálculo de medição do valor agregado e dos índices de desempenho, e apresentação da situação atual do grupo no projeto(Adiantamento do Back End).
+
+### Apresentação Semanal do andamento PSW
+* Data: 22/06/22
+* Meio: Presencial
+* Envolvidos: Desenvolvedores e Diogo (Product Owner)
+* Informação envolvida: Apresentação do front end funcional que estava atrasado e do Back end que estava adiantado.
+
 
 
 
