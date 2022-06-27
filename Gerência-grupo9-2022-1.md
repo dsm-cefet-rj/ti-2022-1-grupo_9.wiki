@@ -378,6 +378,21 @@ Temos quatro diferentes momentos de comunicação, afim de registrar cada faremo
 * Envolvidos: Desenvolvedores e Diogo (Product Owner)
 * Informação envolvida: Apresentação do front end funcional que estava atrasado e do Back end que estava adiantado.
 
+## Relatório de Qualidade
+Como falado no planejamento do controle de qualidade, é importante que a experiencia do usuário seja rápida eficiente, isto consiste também no fácil aprendizado, para redigir esse relatório será dividido em 3 partes, registrar uma conta,
+
+## Status Report 25/06
+![image](https://user-images.githubusercontent.com/72893497/175869548-26290cf8-500d-4dd1-b333-77e7a5171592.png)
+
+### Planilha
+![image](https://user-images.githubusercontent.com/72893497/175868648-68b198da-c7ed-4ff0-b9d7-40e7b1a8300a.png)
+
+
+### Gráfico
+![Medio-de-valor-agregado](https://user-images.githubusercontent.com/72893497/175868736-dd840887-ad39-45d9-bf69-c25bc1c0fdbe.jpg)
+* Índice de Desempenho do cronograma: 1,17
+* Índice de Desempenho do custo: 0,9
+
 
 
 
