@@ -379,16 +379,14 @@ Temos quatro diferentes momentos de comunicação, afim de registrar cada faremo
 * Informação envolvida: Apresentação do front end funcional que estava atrasado e do Back end que estava adiantado.
 
 ## Relatório de Qualidade
-Como falado no planejamento do controle de qualidade, é importante que a experiência do usuário seja rápida eficiente, isto consiste também no fácil aprendizado, para redigir esse relatório será dividido em 3 partes, registrar uma conta, Escolha do quarto e fazer uma reserva.
 
-### Registrar uma conta
-Esta parte tem 6 campos onde é feita a conta do usuário, devido ao fato de serem relativamente poucos campos com as informações essenciais é considerado uma boa iniciativa por parte dos desenvolvedores e uma boa experiência, talvez uma forma boa de melhorar seria usar login através de outras plataformas como google ou facebook.
+# Evidência 
+https://youtu.be/sGzVvXhhXoE
 
-### Escolha do quarto
-Os quartos se localizam na barra de navegação porém não tem nada na página principal que possa levar aos quartos, algo que poderia melhorar, além disso, a listagem dos quartos é simples e atraente.
-
-### Fazer uma reserva
-Aqui também há um processo rápido de poucos cliques porém uma forma de melhorar seria dificultar mais o processo de cancelamento de uma reserva, podendo diminuir assim o churn rate.
+# Problemas encontrados:
+* Difícil acesso das funcionalidades, 2 cliques através de menus.
+* Poder reservar um quarto como usuário que foi deletado como administrador.
+* Ao trocar senha, aparecer um atributo confirmarSenha no banco de dados exibindo a senha anterior não criptografada.
 
 ## Status Report 25/06
 ![image](https://user-images.githubusercontent.com/72893497/175869548-26290cf8-500d-4dd1-b333-77e7a5171592.png)
