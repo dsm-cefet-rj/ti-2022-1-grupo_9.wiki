@@ -278,7 +278,7 @@ link para o projeto no Project libre https://drive.google.com/file/d/1N3z-cEXgzw
 
 Como foi dito anteriormente, é importante garantir uma facilidade e rapidez na compra de uma reserva, para impedir que o usuário desista da compra. Como isto representa um dos principais riscos do projeto, é essencial a garantia da qualidade deste processo.
 
-Para isto serão feitos testes de qualidade junto com uma avaliação dos requisitos (ver se todos os requisitos estão presentes e funcionando do jeito que deveriam funcionar) utilizando análise de processos. Além disto será feito um controle de qualidade através de revisões de qualidade e avaliações automáticas do software para análise quantitativa dos processos sendo realizados
+Para isto serão feitos testes de qualidade junto com uma avaliação dos requisitos (ver se todos os requisitos estão presentes e funcionando do jeito que deveriam funcionar) utilizando análise de processos. Além disto será feito um controle de qualidade através de revisões de qualidade.
 
 ## Plano de Comunicação
 
