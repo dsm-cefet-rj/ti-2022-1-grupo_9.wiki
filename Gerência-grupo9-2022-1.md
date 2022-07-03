@@ -355,10 +355,13 @@ Para o cálculo do desempenho do custo foi feito a divisão do valor agregado pe
 Temos quatro diferentes momentos de comunicação, afim de registrar cada faremos aqui um relatório da data da comunicação, meio de comunicação, envolvidos e informação envolvida:
 
 ### Discussão sobre gerenciamento do grupo
-* Data: 26/06/22
+* Data: 01/07/22
 * Meio: Discord
-* Envolvidos: Lucca (Gerente) e os três desenvolvedores.
-* Informação envolvida: Teste da qualidade do projeto feito por Lucca, coleta do quanto foi trabalhado na semana, e o que foi discutido na ultima reunião de desenvolvedores.
+* Envolvidos: Lucca (Gerente) e dois dos desenvolvedores.
+* Informação envolvida: Mostra dos problemas encontrados durante a avaliação da qualidade do projeto
+
+### Evidência
+https://youtu.be/RLn12tyZ_QE 
 
 ### Reunião de desenvolvedores
 * Data: 20/06/22
