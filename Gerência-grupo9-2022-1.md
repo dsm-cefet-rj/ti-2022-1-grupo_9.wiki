@@ -403,6 +403,23 @@ https://youtu.be/sGzVvXhhXoE
 * Índice de Desempenho do cronograma: 1,17
 * Índice de Desempenho do custo: 0,9
 
+## Status report 08/07
+![image](https://user-images.githubusercontent.com/72893497/177917246-ce55c74e-455c-4b40-bf4e-173f7086cc69.png)
 
+### Riscos e monitoramento
+Por mais que o grupo tenha tido problemas na apresentação passada pela falta do mongoDB instalado, o grupo tem um projeto completo e continua com riscos baixos, porém ainda esta sendo feito um monitoramento de possiveis funcionalidades que estejam em falta
+
+### Gerenciamento das partes interessadas
+| **Partes interessadas**  | Não informado  |  Resistente | Neutro  | Dá Apoio | Lidera  |
+| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
+|  Gerente do projeto |   |   |   |   | CD  |
+| Equipe do projeto  |   |   |   |   |  CD |
+|  Product Owner |   |   |   | D  |   |
+|  Donos da Pousada |  C |   |   |  D |   |  
+|  Clientes da Pousada |  C |   |   | D  |   |  |
+
+###### Legenda: (c) Interesse atual (D) Interesse desejado
+
+Como meio de engajar e melhorar o engajamento das partes interessadas que se tratam do donos da pousada e clientes da pousada, por um lado mostrar o andamento do projeto e o estado atual da aplicação poderia ser uma boa ideia, e no caso dos clientes começar a campanha de marketing digital seria uma alternativa
 
 
