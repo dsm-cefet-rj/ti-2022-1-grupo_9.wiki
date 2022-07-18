@@ -423,3 +423,26 @@ Por mais que o grupo tenha tido problemas na apresentação passada pela falta d
 Como meio de engajar e melhorar o engajamento das partes interessadas que se tratam do donos da pousada e clientes da pousada, por um lado mostrar o andamento do projeto e o estado atual da aplicação poderia ser uma boa ideia, e no caso dos clientes começar a campanha de marketing digital seria uma alternativa
 
 
+## Lições aprendidas
+
+### O que deu errado durante o projeto
+Adiantamento de certos artefatos do projeto em detrimento de outros, falhas durante apresentação para partes interessadas ( tanto o product owner quanto para o cliente)
+
+### Causas
+certo conhecimento e experiência anterior fez com que o projeto seguisse uma linha diferente do que era esperado pelo Product Owner, faltas de desenvolvedores e falta de equipamento fez com que algumas apresentações e comunicações com o product owner tenham sido abaixo do esperado
+
+### O que poderia ter sido feito
+Tivesse seguido uma ordem dos artefatos pedidos mesmo que estejam sendo feitos de uma forma diferente e houvesse uma presença e preparação melhor do grupo durante as apresentações.
+
+### o que deu certo
+Por mais que houve um desvio durante o projeto do que era pedido, foi adiantado diversas entregas relacionadas ao back end do projeto, além disso a experiência de um dos desenvolvedores serviu para uma boa qualidade do produto entregue
+
+### Causas
+Experiência anterior em desenvolvimento para web de um dos desenvolvedores.
+
+### Como podemos reaproveitar 
+Ter uma equipe diversificada com pessoas com mais experiência no desenvolvimento
+
+
+
+
