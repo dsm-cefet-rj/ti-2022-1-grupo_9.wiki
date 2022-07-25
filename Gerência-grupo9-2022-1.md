@@ -444,5 +444,7 @@ Experiência anterior em desenvolvimento para web de um dos desenvolvedores.
 Ter uma equipe diversificada com pessoas com mais experiência no desenvolvimento
 
 
+https://cefetrjbr-my.sharepoint.com/:w:/g/personal/12571131788_cefet-rj_br/EahiZm2kdT5GifLxCEs_3EsBERYDqdGqb3iDdjWoKBK4tg?e=CAB7Vc
+
 
 
